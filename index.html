@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Finance Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="mark">FD</div>
+      <div>
+        <h1>Premium Finance Dashboard</h1>
+        <p>Elegant analytics UI for frontend portfolio</p>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <div class="search-wrap">
+        <span>⌕</span>
+        <input id="searchInput" type="text" placeholder="Search cards, tables, sections..." />
+      </div>
+      <button id="themeBtn" class="btn btn-ghost" type="button">Dark Mode</button>
+      <button id="menuBtn" class="btn btn-ghost mobile-only" type="button">Menu</button>
+    </div>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="profile-mini card">
+      <div class="avatar">N</div>
+      <div>
+        <strong>Nithish Kumar</strong>
+        <p>Frontend Developer</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="nav-link active" href="#overview">Overview</a>
+      <a class="nav-link" href="#metrics">Key Metrics</a>
+      <a class="nav-link" href="#portfolio">Portfolio</a>
+      <a class="nav-link" href="#markets">Market Watch</a>
+      <a class="nav-link" href="#transactions">Transactions</a>
+      <a class="nav-link" href="#insights">Insights</a>
+      <a class="nav-link" href="#profile">Profile</a>
+    </nav>
+
+    <div class="sidebar-card card">
+      <span class="small-label">Monthly Growth</span>
+      <strong class="count-up" data-count="18" data-suffix=".%">0%</strong>
+      <p>Strong performance this month.</p>
+      <div class="mini-bar animate-bars">
+        <span style="--h: 40%"></span>
+        <span style="--h: 60%"></span>
+        <span style="--h: 52%"></span>
+        <span style="--h: 78%"></span>
+        <span style="--h: 64%"></span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section id="overview" class="hero card section-block reveal">
+      <div class="hero-copy">
+        <span class="badge">Modern Finance UI • Responsive • High Level Design</span>
+        <h2>Track money, markets, and portfolio performance in one place.</h2>
+        <p>
+          This project is designed to look like a current premium website with clean spacing,
+          glass-style cards, strong hierarchy, and multiple useful sections for your frontend profile.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#portfolio">View Portfolio</a>
+          <a class="btn btn-secondary" href="#transactions">See Transactions</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span>Total Balance</span>
+            <strong class="count-up" data-prefix="$" data-count="48240">0</strong>
+          </div>
+          <div class="hero-stat">
+            <span>Active Assets</span>
+            <strong class="count-up" data-count="24">0</strong>
+          </div>
+          <div class="hero-stat">
+            <span>Profit This Month</span>
+            <strong class="count-up" data-prefix="+$" data-count="8960">0</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="glass-card metric-glow">
+          <div class="metric-label">Portfolio Score</div>
+          <div class="metric-value count-up" data-count="99" data-suffix="/100">0/100</div>
+          <div class="progress">
+            <span style="width: 84%"></span>
+          </div>
+          <p>Excellent diversification and growth.</p>
+        </div>
+
+        <div class="glass-card ring-card">
+          <div class="ring">
+            <div class="ring-center">
+              <strong class="count-up" data-count="74" data-suffix="%">0%</strong>
+              <span>Goal Reached</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="metrics" class="grid-4 section-block reveal">
+      <article class="card stat-card hover-lift">
+        <div class="stat-head"><span>Income</span><i>↗</i></div>
+        <h3 class="count-up" data-prefix="$" data-count="28400">0</h3>
+        <p>Compared to last month +9.6%</p>
+      </article>
+      <article class="card stat-card hover-lift">
+        <div class="stat-head"><span>Expenses</span><i>↘</i></div>
+        <h3 class="count-up" data-prefix="$" data-count="9230">0</h3>
+        <p>Reduced unnecessary spending</p>
+      </article>
+      <article class="card stat-card hover-lift">
+        <div class="stat-head"><span>Savings</span><i>★</i></div>
+        <h3 class="count-up" data-prefix="$" data-count="11180">0</h3>
+        <p>Healthy reserve maintained</p>
+      </article>
+      <article class="card stat-card hover-lift">
+        <div class="stat-head"><span>Investments</span><i>◌</i></div>
+        <h3 class="count-up" data-prefix="$" data-count="19540">0</h3>
+        <p>Balanced risk and returns</p>
+      </article>
+    </section>
+
+    <section id="portfolio" class="grid-2 section-block reveal">
+      <article class="card panel hover-lift">
+        <div class="section-title">
+          <div>
+            <span class="badge small">Portfolio Growth</span>
+            <h3>Performance chart</h3>
+          </div>
+          <span class="muted">Last 6 months</span>
+        </div>
+
+        <div class="chart animate-bars">
+          <div style="--h: 42%"></div>
+          <div style="--h: 58%"></div>
+          <div style="--h: 49%"></div>
+          <div style="--h: 73%"></div>
+          <div style="--h: 66%"></div>
+          <div style="--h: 88%"></div>
+        </div>
+
+        <div class="chart-legend">
+          <span><i class="dot blue"></i> Portfolio value</span>
+          <span><i class="dot purple"></i> Savings ratio</span>
+          <span><i class="dot pink"></i> Asset growth</span>
+        </div>
+      </article>
+
+      <article id="markets" class="card panel hover-lift">
+        <div class="section-title">
+          <div>
+            <span class="badge small">Market Watch</span>
+            <h3>Trending assets</h3>
+          </div>
+          <span class="muted">Live style cards</span>
+        </div>
+
+        <div class="market-list">
+          <div class="market-item slide-in">
+            <div>
+              <strong>BTC</strong>
+              <p>Bitcoin</p>
+            </div>
+            <span class="positive">+3.2%</span>
+          </div>
+          <div class="market-item slide-in">
+            <div>
+              <strong>ETH</strong>
+              <p>Ethereum</p>
+            </div>
+            <span class="positive">+1.8%</span>
+          </div>
+          <div class="market-item slide-in">
+            <div>
+              <strong>NASDAQ</strong>
+              <p>Tech Index</p>
+            </div>
+            <span class="positive">+0.7%</span>
+          </div>
+          <div class="market-item slide-in">
+            <div>
+              <strong>GOLD</strong>
+              <p>Safe Asset</p>
+            </div>
+            <span class="negative">-0.2%</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="transactions" class="card panel section-block reveal hover-lift">
+      <div class="section-title">
+        <div>
+          <span class="badge small">Transactions</span>
+          <h3>Recent activity</h3>
+        </div>
+        <a class="link" href="#profile">View account</a>
+      </div>
+
+      <div class="table-wrap">
+        <table class="tx-table">
+          <thead>
+            <tr>
+              <th>Transaction</th>
+              <th>Category</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Client payment</td>
+              <td>Income</td>
+              <td>Today</td>
+              <td><span class="status success">Completed</span></td>
+              <td>+$4,500</td>
+            </tr>
+            <tr>
+              <td>Cloud subscription</td>
+              <td>Expense</td>
+              <td>Yesterday</td>
+              <td><span class="status pending">Pending</span></td>
+              <td>-$79</td>
+            </tr>
+            <tr>
+              <td>Portfolio deposit</td>
+              <td>Investment</td>
+              <td>2 days ago</td>
+              <td><span class="status success">Completed</span></td>
+              <td>+$2,000</td>
+            </tr>
+            <tr>
+              <td>Design assets</td>
+              <td>Expense</td>
+              <td>4 days ago</td>
+              <td><span class="status success">Completed</span></td>
+              <td>-$120</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="insights" class="grid-3 section-block reveal">
+      <article class="card insight-card hover-lift">
+        <span class="badge small">Insight 01</span>
+        <h3>Smart saving pattern</h3>
+        <p>You are saving consistently every month. Great sign for long-term growth.</p>
+      </article>
+      <article class="card insight-card hover-lift">
+        <span class="badge small">Insight 02</span>
+        <h3>Balanced portfolio</h3>
+        <p>Your portfolio uses a healthy mix of stable and growth-focused assets.</p>
+      </article>
+      <article class="card insight-card hover-lift">
+        <span class="badge small">Insight 03</span>
+        <h3>Low expense ratio</h3>
+        <p>Monthly expenses are under control, which improves net cash flow.</p>
+      </article>
+    </section>
+
+    <section id="profile" class="card panel section-block profile-area reveal hover-lift">
+      <div class="profile-card">
+        <div class="avatar large pulse">N</div>
+        <div>
+          <span class="badge small">Profile</span>
+          <h3>Nithish Kumar</h3>
+          <p>Frontend Developer • India • Available for UI/React projects</p>
+        </div>
+      </div>
+
+      <div class="profile-grid">
+        <div>
+          <span>Email</span>
+          <strong>nithish@email.com</strong>
+        </div>
+        <div>
+          <span>Role</span>
+          <strong>Frontend Developer</strong>
+        </div>
+        <div>
+          <span>Location</span>
+          <strong>India</strong>
+        </div>
+        <div>
+          <span>Status</span>
+          <strong>Open to work</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
